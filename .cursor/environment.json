@@ -1,0 +1,4 @@
+{
+  "name": "dreamlite (originUi live-build)",
+  "install": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends live-build debootstrap squashfs-tools xorriso isolinux syslinux syslinux-common syslinux-utils grub-pc-bin grub-efi-amd64-bin grub2-common mtools dosfstools ca-certificates debian-archive-keyring curl && curl -fsSL https://deb.debian.org/debian/pool/main/l/live-build/live-build_20250505+deb13u1_all.deb -o /tmp/live-build_trixie.deb && sudo dpkg -i /tmp/live-build_trixie.deb && lb --version"
+}
